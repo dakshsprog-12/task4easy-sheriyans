@@ -1,0 +1,360 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body
+{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(17, 16, 16);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main{
+    height: 90%;
+    width: 90%;
+    display: grid;
+    grid-template-columns: repeat(4,25%);
+    grid-template-rows: repeat(4,25%);
+    gap: 4px;
+    grid-template-areas: 
+    "top1 top2 top3 top4"
+    "bot1 centop1 top3 centop2"
+    "bot1 botop bot3 bot3"
+    "bot1 bot2 bot3 bot3"
+    ;
+}
+.top1{
+    grid-area: top1;
+    border-radius: 30px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 18vw;
+    
+}
+.top1 img{
+    max-width: 110%;
+    max-height: 110%;
+    object-fit: contain;
+}
+.top2{
+    background-color: rgb(33, 31, 31);
+    grid-area: top2;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: -5vw;
+}
+.top2 img{
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+}
+.top3{
+    background-color: rgb(33, 31, 31);
+    grid-area: top3;
+    border-radius: 30px;
+    margin-bottom: -8.5vw;
+}
+.top3 .o{
+    color: white;
+    display: flex;
+    gap: 1vw;
+    font-size: 1.4vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 3vw;
+    padding-top: 3vw;
+    align-items: center;
+
+}
+.top3 .tw{
+    color: white;
+    display: flex;
+    gap: 1vw;
+    font-size: 1.4vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 3vw;
+    padding-top: 2vw;
+    align-items: center;
+}
+.top3 .th{
+    color: white;
+    display: flex;
+    gap: 1vw;
+    font-size: 1.3vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 3vw;
+    padding-top: 2vw;
+    align-items: center;
+}
+.top3 .chose{
+    margin-left: 2.4vw;
+    width: 17vw;
+    height: 2.3vw;
+    background-color: rgb(58, 58, 58);
+    border-radius: 14px;
+    position: relative;
+    display: flex;
+    margin-top: 2vw;
+}
+.top3 .f{
+    color: white;
+    display: flex;
+    gap: 1vw;
+    font-size: 1.3vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 3vw;
+    padding-top: 2vw;
+    align-items: center;
+    position: absolute;
+    margin-top: -1.8vw;
+    margin-left: -2.4vw;
+
+}
+.top3 .f i{
+    color: rgb(178, 235, 65);
+}
+.top3 .fi{
+    color: white;
+    display: flex;
+    gap: 1vw;
+    font-size: 1.3vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 3vw;
+    padding-top: 2vw;
+    align-items: center;
+}
+.top3 .si{
+    color: white;
+    display: flex;
+    gap: 1vw;
+    font-size: 1.3vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 3vw;
+    padding-top: 2vw;
+    align-items: center;
+}
+.top3 .s{
+    color: white;
+    display: flex;
+    gap: 1vw;
+    font-size: 1.3vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 3vw;
+    padding-top: 8vw;
+    align-items: center;
+}
+.top4{
+    background-color: rgb(185, 73, 250);
+    grid-area: top4;
+    border-radius: 30px;
+    margin-bottom: 5vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-left: 0.8vw;
+}
+.top4 .vline{
+    
+    color: white;
+}
+.top4 .lft{
+    display: flex;
+    align-items: center;
+    gap: 0.3vw;
+}
+.top4 .rft{
+    display: flex;
+    align-items: center;
+    gap: 0.3vw;
+}
+.top4 .lft i{
+    font-size: 2.5vw;
+}
+.top4 .rft i{
+    font-size: 2.5vw;
+}
+.bot1{
+    grid-area: bot1;
+    border-radius: 30px;
+    margin-top: 6vw;
+    border: solid 2px rgb(127, 255, 47);
+}
+.bot1 p{
+    margin-left: 1.2vw;
+    margin-bottom: 4px;
+    color: rgb(222, 99, 222);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    letter-spacing: 3px;
+    font-size: 1vw;
+}
+.bot1 h1{
+    letter-spacing: -3px;
+    font-size: 5.9vw;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin-bottom: 1.3vw;
+    margin-top: 1vw;
+}
+.lne{
+    width: 90%;
+    height: 1px;
+    background-color: gray;
+    margin-left: 1vw;
+    margin-top: 4vw;
+}
+.bot1 .one{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-left: 1.8vw;
+    margin-top: 3vw;
+}
+.bot1 img{
+   height: 9vw;
+   margin-left: 2.4vw;
+}
+.one i{
+    color: greenyellow;
+    font-size: 5vw;
+}
+.one p{
+    color: white;
+    font-size: 1.1vw;
+}
+
+.bot2{
+    background-color: rgb(168, 223, 57);
+    grid-area: bot2;
+    border-radius: 30px;
+    margin-top: 4.5vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.3vw;
+}
+.bot2 img{
+    height: 5vw;
+}
+.bot2 h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1.6vw;
+    color: black;
+}
+.bot2 p{
+    color: black;
+    font-size: 1vw;
+}
+.bot2 i{
+    font-size: 3vw;
+    color: black;
+}
+.bot3{
+    background-color: white;
+    color: black;
+    grid-area: bot3;
+    border-radius: 30px;
+    margin-top: 9vw;
+    display: flex;
+    justify-content: space-around;
+
+}
+.bot3 .lft{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    width: 20vw;
+    padding-top: 2vw;
+}
+.bot3 .lft h1{
+    font-size: 2.2vw;
+}
+.bot3 .lft p{
+    padding-top: 6.6vw;
+    font-size: 1.2vw;
+}
+.bot3 .rft{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding-top: 2vw;
+
+}
+.bot3 .rft img{
+    width: 12vw;
+}
+.bot3 .rft p{
+    font-size: 5vw;
+}
+.bot3 .rft .rew{
+    height: 3vw;
+    width: 12vw;
+    background-color: rgb(125, 0, 209);
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 0.6vw;
+    gap: 1vw;
+}
+.centop1{
+    background-color: rgb(33, 31, 31);
+    grid-area: centop1;
+    border-radius: 30px;
+    margin-bottom: -8.5vw;
+    margin-top: 5.5vw;
+}
+.centop1 .tp{
+    display: flex;
+    font-size: 0.9vw;
+    color: gray;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 1.8vw;
+}
+.tp i{
+    font-size: 2.5vw;
+    color: greenyellow;
+}
+.tp p{
+    width: 9vw;
+}
+.mid{
+    color: white;
+    padding-left: 1.8vw;
+    padding-top: 1.2vw;
+    width: 17vw;
+    font-size: 1.3vw;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.bot{
+    font-size: 0.9vw;
+    color: gray;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 1.8vw;
+    padding-top: 2.3vw;
+}
+.centop2{
+    background-image: url(./img2.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    grid-area: centop2;
+    border-radius: 30px;
+    margin-top: -5vw;
+    margin-bottom: -9vw;
+}
+.botop{
+    background-color: rgb(33, 31, 31);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4.5vw;
+    grid-area: botop;
+    border-radius: 30px;
+    margin-top: 9vw;
+    margin-bottom: -4vw;
+}
